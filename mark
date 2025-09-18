@@ -1,0 +1,61 @@
+user_first_name = "Mark Lester"
+user_last_name = "Malbog"
+user_age = 21
+user_height = 1.70
+user_city = "Bayambang"
+is_student = True
+
+print("=== USER PROFILE ===")
+print("Name:", user_first_name , user_last_name)
+print("Age:", user_age)
+print("Height:", f"{user_height} meters")
+print("City:", user_city)
+print("Student Status:", is_student)
+
+print("=== SIMPLE CALCULATOR ===")
+
+first_number = float(input("Enter first number: "))
+second_number = float(input("Enter second number: "))
+
+addition = first_number + second_number
+subtraction = first_number - second_number
+multiplication = first_number * second_number
+division = first_number / second_number
+modulus = first_number % second_number
+exponentiation = first_number ** second_number
+floor_division = first_number // second_number
+
+print(f"Results for {first_number} and {second_number}:")
+print(f"Addition: {first_number} + {second_number} = {addition}")
+print(f"Subtraction: {first_number} - {second_number} = {subtraction}")
+print(f"Multiplication: {first_number} × {second_number} = {multiplication}")
+print(f"Division: {first_number} ÷ {second_number} = {division}")
+print(f"Modulus: {first_number} % {second_number} = {modulus}")
+print(f"Exponentiation: {first_number} ^ {second_number} = {exponentiation}")
+print(f"Floor Division: {first_number} // {second_number} = {floor_division}")
+
+print("=== STRING OPERATIONS ===")
+full_name = user_first_name + " " + user_last_name
+greeting = f"Hello, {full_name} from {user_city}!"
+print("Concatenated greeting:", greeting)
+
+print("-" * 30)
+print("Name in uppercase:", full_name.upper())
+print("Name in lowercase:", full_name.lower())
+print(f"Name length: {len(full_name)} characters")
+formatted_info = f"{user_first_name} {user_last_name} is {user_age} years old, {user_height}m tall, and lives in {user_city}."
+print("Formatted user info:", formatted_info)
+
+print("=== DATA TYPE INFORMATION ===")
+print("Type of user_name:", type(full_name))
+print("Type of user_age:", type(user_age))
+print("Type of user_height:", type(user_height))
+print("Type of is_student:", type(is_student))
+print("Type of addition result:", type(addition))
+
+print("=== COMPARISON OPERATIONS ===")
+print(f"Is {first_number} equal to {second_number}? {first_number == second_number}")
+print(f"Is {first_number} greater than {second_number}? {first_number > second_number}")
+print(f"Is {first_number} less than or equal to {second_number}? {first_number <= second_number}")
+
+print("=== ACTIVITY COMPLETE ===")
